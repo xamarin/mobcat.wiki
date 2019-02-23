@@ -6,7 +6,7 @@ After doing a lot of code reviews, our team realized we noticed a few common iss
 
 ### Why use this Toolbox?
 
-We noticed glaring issues in our code reviews, we made this toolbox to use internally for services and setup we used to fix code or start new project code. We are now sharing it with everyone else to use. 
+As a team, we wanted a standardized shared codebase we could all use. We made this toolbox to use internally for services and setup we used to fix code or start new project code. We are now sharing it with everyone else to use. 
 
 The Toolbox can be used with a Xamarin.Forms solution or Xamarin.iOS/ Xamarin.Android native project as well. 
 
