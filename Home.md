@@ -2,7 +2,7 @@
 
 ### What is the Toolbox?
 
-After doing a lot of code reviews, our team realized we noticed a few common issues usually rooted with Architecture patters and created our own Best Practices list. We decided, why not share this with everyone else so we can all be happy together. The MobCAT Toolbox are .NET Standard projects that can be added to your Xamarin solution to help create a sound architecture pattern and promote maximum amount of code share. 
+After doing a lot of code reviews, our team realized we noticed a few common issues usually rooted with bad architecture patterns and that led us to create our own best practices list. We decided, why not share this with everyone else so we can all be happy together. The MobCAT Toolbox are .NET Standard projects that can be added to your Xamarin solution to help create a sound architecture pattern and promote maximum amount of code share. 
 
 ### Why use this Toolbox?
 
