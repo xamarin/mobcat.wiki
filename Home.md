@@ -22,7 +22,7 @@ The following sections explain the different parts of the Toolbox and with examp
 * [[MVVM|MVVM Helpers]]
 * [[Forms|Forms]]
 
-## Beyond the Toolbox
+## Beyond the MobCAT Framework
 
 Coming soon, we will be sharing other resources that would be helpful to other Xamarin Devs. Here's a sneak peak of some topics :
 
