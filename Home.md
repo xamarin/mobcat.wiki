@@ -19,7 +19,7 @@ Always. As JKR said in Harry Potter, after all this time, Always.
 The following sections explain the different parts of the Toolbox and with example usages.
 
 * [[Services|Services]]
-* [[MVVM|POP Extension]]
+* [[MVVM|MVVM Helpers]]
 * [[Forms|Forms]]
 
 ## Beyond the Toolbox
