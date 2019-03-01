@@ -26,5 +26,5 @@ The following sections explain the different parts of the Toolbox and with examp
 
 Coming soon, we will be sharing other resources that would be helpful to other Xamarin Devs. Here's a sneak peak of some topics :
 
-* [[UI Testing Suggestions]]
+* [[UI Testing Guidelines]]
 * [[Code Review Template]]
