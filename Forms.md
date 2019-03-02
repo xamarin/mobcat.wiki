@@ -1,3 +1,2 @@
-# Navigation Service
-
-This service can be used to provide the functionality to navigate via View Models.
+### Localization
+Localization is implemented using .resx resources based on the [official Xamarin sample](https://github.com/xamarin/xamarin-forms-samples/tree/master/UsingResxLocalization). Malay (ms) and Arabic (ar) localization has been implemented with RTL (Right-to-Left) language support.
