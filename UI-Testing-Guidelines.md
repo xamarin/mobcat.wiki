@@ -1,11 +1,11 @@
-# Page Object Pattern
+### Page Object Pattern
 UI Testing is implemented using the Page Object Pattern (POP) where each page corresponds to a Page class in the UITest Project.
 
 Nuget: [https://www.nuget.org/packages/Xamarin.UITest.POP](https://www.nuget.org/packages/Xamarin.UITest.POP)
 
 Sample: [https://github.com/xamarin-automation-service/uitest-pop-example](https://github.com/xamarin-automation-service/uitest-pop-example)
 
-# Example flow for adding a UI Test
+### Example flow for adding a UI Test
 Let's go through the steps for adding a UITest to toggle a Switch Element on a page named HomePage as an example:
 1. Add a UI Test project to your solution
 2. Add the POP Nuget package referenced above to the project
