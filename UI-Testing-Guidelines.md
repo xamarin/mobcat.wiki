@@ -5,6 +5,10 @@ Nuget: [https://www.nuget.org/packages/Xamarin.UITest.POP](https://www.nuget.org
 
 Sample: [https://github.com/xamarin-automation-service/uitest-pop-example](https://github.com/xamarin-automation-service/uitest-pop-example)
 
+Best practices and tips: [https://blog.xamarin.com/best-practices-tips-xamarin-uitest/](https://blog.xamarin.com/best-practices-tips-xamarin-uitest/)
+
+Channel 9 Video for best practices and tips: [https://channel9.msdn.com/Shows/XamarinShow/Best-Practices-for-User-Interface-Automation](https://channel9.msdn.com/Shows/XamarinShow/Best-Practices-for-User-Interface-Automation)
+
 ### Example flow for adding a UI Test
 Let's go through the steps for adding a UITest to toggle a Switch Element on a page named HomePage as an example:
 1. Add a UI Test project to your solution
