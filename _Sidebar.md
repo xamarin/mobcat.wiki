@@ -7,5 +7,5 @@
 
 ### Beyond the MobCAT Framework
 
-* [[UI Testing Suggestions|]]
+* [[UI Testing Guidelines|]]
 * [[Code Review Template|]]
